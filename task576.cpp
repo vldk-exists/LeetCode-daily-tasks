@@ -1,0 +1,18 @@
+/*
+An integer divisible by the sum of its digits is said to be a Harshad number. You are given an integer x. Return the sum of the digits of x if x is a Harshad number, otherwise, return -1.
+*/
+
+class Solution {
+public:
+    int sumOfTheDigitsOfHarshadNumber(int x) {
+        int a = 0;
+        int b = x;
+        while (b > 0) {
+            a += b % 10;
+            b /= 10;
+        }
+
+        if (x % a == 0) return a;
+        return -1;
+    }
+};
